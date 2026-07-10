@@ -163,6 +163,7 @@ app.post("/api/chat", async function (req, res) {
     const convo = chat.messages.map(m => ({ role: m.role, content: m.content }));
 
     const finalText = await agent.run({
+      chatId: chatId,
       messages: convo,
       folder: chat.folder,
       emit: emit,
