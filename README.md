@@ -1,6 +1,6 @@
 # code-genie
 
-An AI software factory with persistent memory. Code Genie is a web chat
+An Claude Code clone with persistent memory. Code Genie is a web chat
 interface where an AI agent plans tasks, reads and writes files in a folder you
 select, spawns specialised subagents, and pauses to ask you questions when it
 needs clarification. It remembers facts about you across sessions using Mem0.
